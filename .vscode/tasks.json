@@ -1,0 +1,15 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run Backend",
+            "type": "shell",
+            "command": "cd whatsappclone-app && mvn spring-boot:run"
+        },
+        {
+            "label": "Run Frontend",
+            "type": "shell",
+            "command": "cd whatsappclone-app && ng serve"
+        }
+    ]
+}
